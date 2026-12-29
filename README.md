@@ -72,3 +72,19 @@ week2_data_warehouse/
 │   ├── q1.sql
 │   ├── q2.sql
 │   ├── q3.sql
+│   ├── q4.sql
+│   └── q5.sql
+│
+└── README.md
+```
+
+## Execution Order
+
+1. Create the assignment database.
+2. Execute the seed SQL script.
+3. Execute each solution file from Q1 to Q5.
+4. Verify the outputs using the SELECT queries included in each solution.
+
+## Conclusion
+
+This assignment demonstrates practical applications of denormalization, views, stored procedures, window functions, Slowly Changing Dimensions, and data integrity constraints in PostgreSQL.
